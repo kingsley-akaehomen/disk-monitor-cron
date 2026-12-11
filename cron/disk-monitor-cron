@@ -1,0 +1,3 @@
+# Replace Uses/mac with your own ubuntu user home directory
+
+*/5 * * * * /bin/bash /Users/mac/disk-monitor/scripts/disk-monitor.sh
